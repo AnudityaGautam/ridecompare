@@ -1,0 +1,26 @@
+{
+  "name": "RideCompare — Compare Uber, Ola & Rapido",
+  "short_name": "RideCompare",
+  "description": "One route. Three providers. Smarter rides. Compare community-reported ride fare estimates across Uber, Ola, and Rapido.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070b14",
+  "theme_color": "#0f172a",
+  "categories": ["travel", "navigation", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
